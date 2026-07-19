@@ -1,4 +1,4 @@
-# OpenNetAdmin 18.1.1 - Reverse Shell (CVE-2019-11026)
+# OpenNetAdmin 18.1.1 - Reverse Shell
 
 Single-shot reverse shell trigger for OpenNetAdmin v18.1.1, exploiting the
 unauthenticated command injection in the `xajax` tooltips handler.
